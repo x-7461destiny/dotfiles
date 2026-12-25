@@ -9,6 +9,12 @@
 
 # -- bindings ------------------------------------------------------------------
 
+# Forward OSC 52 clipboard sequences through tmux to the terminal (WezTerm).
+# This makes both Neovim yanks and tmux copy-mode yanks reach the Windows
+# clipboard over the existing SSH connection.
+set -g set-clipboard on
+set -g allow-passthrough on
+
 # preserve tmux stock bindings,
 # while adding bindings that don't conflict with these stock bindings
 # /!\ this disables some of Oh my tmux! bindings described in README.md

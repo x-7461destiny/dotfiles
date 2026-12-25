@@ -2,6 +2,7 @@ return {
    -- behaviours
    automatically_reload_config = true,
    check_for_updates = false,
+   enable_osc52 = true,
    exit_behavior = 'CloseOnCleanExit', -- if the shell program exited with a successful status
    status_update_interval = 1000,
    -- This disables IME where WezTerm supports it; Windows may still keep IME available.
